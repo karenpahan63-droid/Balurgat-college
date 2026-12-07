@@ -1,0 +1,6 @@
+{
+  "name": "Balurghat College — Official Website",
+  "description": "Official institutional portal of Balurghat College (Established in 1948, Affiliated to University of Gour Banga) featuring admissions, academics, notices, student corner, and campus resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

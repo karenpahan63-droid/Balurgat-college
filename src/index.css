@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: "Source Serif 4", Georgia, Cambria, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-college-teal: #078DBD;
+  --color-college-royal: #164A91;
+  --color-college-navy: #102F70;
+  --color-college-ice: #EAF4FC;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+.bg-college-gradient {
+  background: linear-gradient(180deg, #078DBD 0%, #164A91 48%, #102F70 100%);
+}
+
+.bg-college-gradient-deep {
+  background: linear-gradient(180deg, #164A91 0%, #102F70 100%);
+}
+
+.bg-college-utility {
+  background: linear-gradient(180deg, #164A91 0%, #0C2356 100%);
+}
+
+.bg-college-reference-swatch {
+  background-image: url("/assets/aistudio/image_c71c16dc.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+@keyframes flash-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-flash-marquee {
+  display: flex;
+  width: max-content;
+  animation: flash-marquee 38s linear infinite;
+}
+
+.flash-ticker-viewport:hover .animate-flash-marquee,
+.flash-ticker-viewport:focus-within .animate-flash-marquee,
+.animate-flash-marquee[data-paused="true"] {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-flash-marquee {
+    animation: none;
+    flex-wrap: wrap;
+    width: auto;
+  }
+}

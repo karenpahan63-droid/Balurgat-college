@@ -1,0 +1,16 @@
+{
+  "visitorCount": 3,
+  "feedbackEntries": [
+    {
+      "name": "Soham Sen",
+      "email": "soham@example.com",
+      "phone": "",
+      "role": "Student",
+      "category": "General Feedback",
+      "subject": "Library Timings Inquiry",
+      "message": "Requesting confirmation of Central Library reading room hours during semester break.",
+      "id": "BC-FB-2026-0001",
+      "createdAt": "2026-12-07T07:56:53.696Z"
+    }
+  ]
+}
